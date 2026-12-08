@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1121,
+  "structure": "umbrella",
+  "slug": "switchboardupgradesbrisbane-159",
+  "project": "switchboard-upgrade-brisbane-diy-vs-professional-4fe1f86810385e",
+  "parent_t1_ref": "switchboardupgradesbrisbane-009",
+  "node_role": "buffer",
+  "money_target": "switchboardupgradesbrisbane.au",
+  "primary_kw": "switchboard upgrade brisbane diy vs professional",
+  "intended_url": "https://sitesau.github.io/switchboardupgradesbrisbane-159/",
+  "tier": "T2",
+  "writeback_nonce": "5a363702bbc4122e",
+  "links": [
+    {
+      "target_url": "https://switchboard-upgrade-brisbane-switchboardupgradesbrisbane-1ecc21.gitlab.io/",
+      "anchor": "Switchboard Upgrade Brisbane: A Practical Homeowner Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
